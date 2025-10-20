@@ -1,0 +1,140 @@
+body{
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#f4f4f4;
+    color: #222;
+}
+header{
+    background-color: #b30000;
+    color: white;
+    padding:10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+@font-face {
+  font-family: "Impact";
+  src: url("Fonts/Impact.ttf")format(truetype);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header h1{
+    margin: 0;
+}
+nav ul {
+    list-style:  none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap:20px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #ffeb99;
+    font-weight: bold;
+}
+nav ul li a hover{
+    color: white;
+
+}   
+main {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+aside.left{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+aside.left img{
+    width:100%;
+    border:3px solid white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+
+}
+.centro h2{
+    color:#b30000;
+}
+.centro h3{
+    color: #b30000
+}
+.centro article{
+    margin-bottom:20px;
+}
+.derecha{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+.peliculas{
+    background-color: #3a665a;
+    color:white;
+    padding:15px;
+    border-radius: 5px;
+    text-align:center;
+}
+.peliculas img{
+    width:100%;
+    margin-bottom: 10px;
+}
+
+#publicidad.anuncio{
+    width: 100%;
+    max-width: 280px;
+    border-radius: 8px;
+}
+.logo{
+    width: 70px;
+    height: 70px;
+    background-color: #600;
+    border-radius: 15px 0 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    float: left;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.4);
+}
+.logo span{
+    color: #f4f4f4;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+#logo:hover{
+    cursor: move;
+    -moz-transform: scale(1.5)rotate(15deg);
+-webkit-transform: scale(1.5)rotate(15deg);
+-o-transform:scale(1.5)rotate(15deg);
+-ms-transform: scale(1.5)rotate(15deg);
+transform: scale(1.5)rotate(15deg);
+}
+span{
+background-color: #b30000;
+}
+/*******************/
+main{
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 2%;
+    row-gap: 40px;
+
+
+}
+main h1{
+    width: 100%;
+}
+article{
+    background-color: #b30000;
+    min-height: 200px;
+    width: 49%;
+
+}
+
